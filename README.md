@@ -19,15 +19,15 @@ The following charts were generated to effectively visualize and analyze the dat
 
 ### 1. Bar Chart
 Used to compare categorical data and identify top-performing segments across the e-commerce dataset.
-![Bar Chart](PROJECT 4/SCREENSHOT_BAR_CHART.PNG)
+<img src="PROJECT%204/SCREENSHOT_BAR_CHART.PNG" alt="Bar Chart" width="100%">
 
 ### 2. Line Chart
 Used to track trends over time, highlighting sales trajectory, performance growth, or seasonal patterns.
-![Line Chart](PROJECT 4/SCREENSHOT_LINE_CHART.PNG)
+<img src="PROJECT%204/SCREENSHOT_LINE_CHART.PNG" alt="Line Chart" width="100%">
 
 ### 3. Pie Chart
 Used to show the percentage distribution and market share contributions of different product categories.
-![Pie Chart](PROJECT 4/SCREENSHOT_PIE_CHART.PNG)
+<img src="PROJECT%204/SCREENSHOT_PIE_CHART.PNG" alt="Pie Chart" width="100%">
 
 ## 📁 Repository Structure
 ```text
@@ -41,7 +41,7 @@ Used to show the percentage distribution and market share contributions of diffe
 
 ## 🚀 How to Run This Project
 1. Clone this repository to your local system.
-2. Ensure you have python libraries installed: `pip install pandas matplotlib seaborn numpy`.
+2. Ensure you have the required Python libraries installed: `pip install pandas matplotlib seaborn numpy`.
 3. Open and run the `DATA VISUALISIZATION.IPYNB` file inside the `PROJECT 4` folder.
 
 ## 👨‍💻 Author
