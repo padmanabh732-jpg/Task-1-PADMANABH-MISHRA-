@@ -19,16 +19,15 @@ The following charts were generated to effectively visualize and analyze the dat
 
 ### 1. Bar Chart
 Used to compare categorical data and identify top-performing segments across the e-commerce dataset.
-<img src="PROJECT%204/SCREENSHOT_BAR_CHART.PNG" alt="Bar Chart" width="100%">
+<img src="PROJECT%204/SCREENSHOT_BAR_CHART.png" alt="Bar Chart" width="100%">
 
 ### 2. Line Chart
 Used to track trends over time, highlighting sales trajectory, performance growth, or seasonal patterns.
-<img src="PROJECT%204/SCREENSHOT_LINE_CHART.PNG" alt="Line Chart" width="100%">
+<img src="PROJECT%204/SCREENSHOT_LINE_CHART.png" alt="Line Chart" width="100%">
 
 ### 3. Pie Chart
 Used to show the percentage distribution and market share contributions of different product categories.
-<img src="PROJECT%204/SCREENSHOT_PIE_CHART.PNG" alt="Pie Chart" width="100%">
-
+<img src="PROJECT%204/SCREENSHOT_PIE_CHART.png" alt="Pie Chart" width="100%">
 ## 📁 Repository Structure
 ```text
 └── PROJECT 4/
